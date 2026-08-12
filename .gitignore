@@ -1,0 +1,9 @@
+session-summaries/
+__pycache__/
+*.pyc
+.pytest_cache/
+_tmp_*.py
+*.scan.json
+skills/**/scripts/_*.py
+.DS_Store
+Thumbs.db
